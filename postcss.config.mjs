@@ -1,5 +1,9 @@
-const config = {
-  plugins: ["@tailwindcss/postcss"],
-};
+const withMT = require("@material-tailwind/react/utils/withMT");
 
-export default config;
+module.exports = withMT({
+  content: [],
+  theme: {
+    extend: {},
+  },
+  plugins: ["@tailwindcss/postcss"],
+});
